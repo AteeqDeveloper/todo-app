@@ -27,7 +27,7 @@ addForm.addEventListener("submit", function (e) {
     addButton.textContent = "Add Todo";
   }
 
-  // addForm.add.value = ""
+
   addForm.reset();
 });
 
