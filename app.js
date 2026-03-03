@@ -1,7 +1,7 @@
 const addForm = document.querySelector(".add");
 const search = document.querySelector(".search input");
 const list = document.querySelector(".todos");
-const addButton = document.querySelector(".btn");
+const addButton = document.querySelector("button");
 
 let editIndex = null;
 
